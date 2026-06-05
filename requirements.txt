@@ -1,0 +1,9 @@
+aiohttp
+aiofiles
+beautifulsoup4
+lxml
+loguru
+nextcaptcha-python
+browserforge
+gdshortener
+python-dotenv
